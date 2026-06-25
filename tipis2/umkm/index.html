@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jarak Coffee & Eatery — Hidden Gem Cozy Culinary, Limpung Batang</title>
+  <meta name="description" content="Jarak Coffee & Eatery — kafe estetik tersembunyi di Ngaliyan, Limpung, Batang. Nikmati kopi pilihan, makanan lezat, dan view sawah yang menenangkan. Buka 10.00–23.00." />
+  <meta name="keywords" content="Jarak Coffee, cafe Batang, cafe Limpung, kopi Batang, hidden gem Batang, tempat nongkrong Batang" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Jarak Coffee & Eatery — Hidden Gem Limpung Batang" />
+  <meta property="og:description" content="Kafe estetik cozy dengan view sawah di Limpung, Batang. Kopi pilihan, makanan lezat, live music malam hari." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/og-image.jpg" />
+  <meta property="og:url" content="https://jarakcoffee.id" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loading-screen" id="loading-screen">
+    <div class="loading-logo">Jarak Coffee</div>
+    <div class="loading-bar"></div>
+  </div>
+
+  <!-- =====================
+       NAVBAR
+  ===================== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navigasi Utama">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Jarak Coffee Home">
+        <span class="nav-logo-main">Jarak Coffee</span>
+        <span class="nav-logo-sub">& Eatery</span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle tema">☀</button>
+        <a href="login.html" class="btn-nav-login">Login</a>
+        <button class="nav-hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile Navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="service.html">Service</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+  </div>
+
+  <!-- =====================
+       HERO SECTION
+  ===================== -->
+  <header class="hero" id="hero" role="banner">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-text-block">
+        <div class="hero-tag">Hidden Gem · Limpung, Batang</div>
+        <h1 class="hero-title">
+          Where Coffee
+          <em>Meets Soul</em>
+        </h1>
+        <p class="hero-desc">
+          Nikmati pengalaman ngopi di tengah keindahan alam persawahan Limpung. Kopi pilihan, kuliner autentik, dan suasana cozy yang tak terlupakan.
+        </p>
+        <div class="hero-actions">
+          <a href="contact.html" class="btn btn-primary">Pesan Sekarang</a>
+          <a href="#menu" class="btn btn-outline">Lihat Menu</a>
+        </div>
+      </div>
+
+      <div class="hero-side">
+        <div class="hero-stat-grid">
+          <div class="hero-stat">
+            <span class="hero-stat-value" data-count="5" data-suffix="+" aria-label="5 tahun beroperasi">5+</span>
+            <span class="hero-stat-label">Tahun Berdiri</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-value" data-count="4.8" data-suffix="★" aria-label="Rating 4.8 bintang">4.8★</span>
+            <span class="hero-stat-label">Rating Google</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-value" data-count="50" data-suffix="+" aria-label="50 lebih menu tersedia">50+</span>
+            <span class="hero-stat-label">Varian Menu</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-value" data-count="1000" data-suffix="+" aria-label="1000 lebih pelanggan puas">1K+</span>
+            <span class="hero-stat-label">Happy Customer</span>
+          </div>
+        </div>
+        <div class="hero-badge">
+          <span class="hero-badge-dot" aria-hidden="true"></span>
+          Buka hari ini · 10.00 – 23.00
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- =====================
+       ABOUT PREVIEW
+  ===================== -->
+  <section class="about-preview" id="about-preview" aria-labelledby="about-preview-title">
+    <div class="container">
+      <div class="about-preview-grid">
+        <div class="about-preview-img-wrap reveal">
+          <div class="img-placeholder" aria-label="Suasana Jarak Coffee & Eatery">
+            <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;position:absolute;inset:0;" aria-hidden="true">
+              <defs>
+                <radialGradient id="gl1" cx="50%" cy="40%" r="60%">
+                  <stop offset="0%" stop-color="#c9a96e" stop-opacity="0.15"/>
+                  <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="400" height="500" fill="#1a1a1a"/>
+              <rect width="400" height="500" fill="url(#gl1)"/>
+              <!-- Stylized coffee cup illustration -->
+              <ellipse cx="200" cy="300" rx="80" ry="12" fill="#c9a96e" opacity="0.1"/>
+              <path d="M155 240 Q155 320 200 320 Q245 320 245 240 Z" fill="#2a2010" stroke="#c9a96e" stroke-width="1.5" opacity="0.6"/>
+              <path d="M245 265 Q270 265 270 280 Q270 295 245 295" fill="none" stroke="#c9a96e" stroke-width="1.5" opacity="0.6"/>
+              <ellipse cx="200" cy="240" rx="45" ry="8" fill="#c9a96e" opacity="0.3"/>
+              <!-- Steam lines -->
+              <path d="M185 225 Q188 215 185 205 Q182 195 185 185" fill="none" stroke="#c9a96e" stroke-width="1" opacity="0.3" stroke-linecap="round"/>
+              <path d="M200 220 Q203 208 200 198 Q197 188 200 178" fill="none" stroke="#c9a96e" stroke-width="1" opacity="0.3" stroke-linecap="round"/>
+              <path d="M215 225 Q218 215 215 205 Q212 195 215 185" fill="none" stroke="#c9a96e" stroke-width="1" opacity="0.3" stroke-linecap="round"/>
+              <!-- Decorative text -->
+              <text x="200" y="420" text-anchor="middle" font-family="serif" font-size="14" fill="#c9a96e" opacity="0.4" letter-spacing="4">JARAK COFFEE</text>
+              <text x="200" y="440" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#c9a96e" opacity="0.25" letter-spacing="6">EST. 2019</text>
+            </svg>
+          </div>
+          <div class="about-float-badge reveal reveal-delay-2">
+            <span class="about-float-badge-num">5+</span>
+            <span class="about-float-badge-text">Tahun Berdiri</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <span class="section-tag reveal">Tentang Kami</span>
+          <h2 class="section-title reveal reveal-delay-1" id="about-preview-title">
+            Surga Tersembunyi<br><em>di Tengah Sawah</em>
+          </h2>
+          <p class="reveal reveal-delay-2">
+            Jarak Coffee & Eatery hadir sebagai hidden gem cozy culinary di Ngaliyan, Limpung, Kabupaten Batang. Dikelilingi hamparan persawahan hijau yang menenangkan, kami menawarkan pengalaman kuliner yang memanjakan indra.
+          </p>
+          <p class="reveal reveal-delay-3">
+            Dari secangkir V60 yang diseduh dengan cermat hingga hidangan ala carte yang menggugah selera — setiap momen di sini dirancang untuk menjadi kenangan indah. Live music di malam hari melengkapi suasana sempurna untuk menutup hari.
+          </p>
+
+          <div class="about-features reveal reveal-delay-4">
+            <div class="about-feature">
+              <span class="about-feature-icon">☕</span>
+              <div class="about-feature-title">Kopi Specialty</div>
+              <div class="about-feature-desc">V60, Espresso, Vietnam Drip, dan Coffee Latte pilihan terbaik</div>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">🌾</span>
+              <div class="about-feature-title">View Sawah</div>
+              <div class="about-feature-desc">Nikmati pemandangan sunset di atas hamparan persawahan asri</div>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">🎵</span>
+              <div class="about-feature-title">Live Music</div>
+              <div class="about-feature-desc">Hiburan live music setiap malam hari yang menambah keseruan</div>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">🌿</span>
+              <div class="about-feature-title">Halal & Higienis</div>
+              <div class="about-feature-desc">Tidak menyajikan menu daging babi, dijamin halal dan bersih</div>
+            </div>
+          </div>
+
+          <div style="margin-top: 40px;" class="reveal reveal-delay-4">
+            <a href="about.html" class="btn btn-outline">Selengkapnya →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================
+       MENU SECTION
+  ===================== -->
+  <section class="menu-section" id="menu" aria-labelledby="menu-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-tag">Menu Pilihan</span>
+          <h2 class="section-title" id="menu-title">Cita Rasa<br><em>Terbaik Kami</em></h2>
+        </div>
+        <a href="service.html" class="btn btn-outline reveal">Semua Menu →</a>
+      </div>
+
+      <!-- Menu Tabs -->
+      <div class="menu-tabs reveal">
+        <button class="menu-tab active" data-cat="all">Semua</button>
+        <button class="menu-tab" data-cat="kopi">Kopi</button>
+        <button class="menu-tab" data-cat="makanan">Makanan</button>
+        <button class="menu-tab" data-cat="minuman">Minuman</button>
+        <button class="menu-tab" data-cat="dessert">Dessert</button>
+      </div>
+
+      <div class="menu-grid">
+
+        <!-- Card 1 -->
+        <article class="menu-card reveal" data-cat="kopi">
+          <div class="menu-card-img">
+            <div class="menu-card-img-inner">
+              <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;" aria-hidden="true">
+                <rect width="200" height="150" fill="#1a150a"/>
+                <ellipse cx="100" cy="115" rx="50" ry="7" fill="#c9a96e" opacity="0.15"/>
+                <path d="M70 75 Q70 110 100 110 Q130 110 130 75 Z" fill="#3d2810" stroke="#c9a96e" stroke-width="1" opacity="0.8"/>
+                <path d="M130 90 Q145 90 145 100 Q145 110 130 110" fill="none" stroke="#c9a96e" stroke-width="1.5" opacity="0.7"/>
+                <ellipse cx="100" cy="75" rx="30" ry="6" fill="#c9a96e" opacity="0.4"/>
+                <path d="M90 65 Q92 57 90 50" fill="none" stroke="#c9a96e" stroke-width="1" opacity="0.4" stroke-linecap="round"/>
+                <path d="M100 62 Q102 54 100 47" fill="none" stroke="#c9a96e" stroke-width="1" opacity="0.4" stroke-linecap="round"/>
+                <path d="M110 65 Q112 57 110 50" fill="none" stroke="#c9a96e" stroke-width="1" opacity="0.4" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="menu-card-badge">Best Seller</div>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-cat">Kopi Specialty</div>
+            <h3 class="menu-card-name">Kopi V60 Single Origin</h3>
+            <p class="menu-card-desc">Kopi Arabika pilihan diseduh manual dengan metode pour-over V60, menghadirkan rasa fruity dan bright yang memanjakan.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">Rp28.000</span>
+              <button class="menu-card-btn" aria-label="Tambah ke keranjang">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="menu-card reveal reveal-delay-1" data-cat="kopi">
+          <div class="menu-card-img">
+            <div class="menu-card-img-inner">
+              <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;" aria-hidden="true">
+                <rect width="200" height="150" fill="#100d0a"/>
+                <rect x="65" y="50" width="70" height="80" rx="4" fill="#2a1f10" stroke="#c9a96e" stroke-width="1" opacity="0.7"/>
+                <rect x="72" y="40" width="56" height="20" rx="3" fill="#3d2810" stroke="#c9a96e" stroke-width="0.8" opacity="0.6"/>
+                <ellipse cx="100" cy="76" rx="22" ry="5" fill="#1a0f05" opacity="0.8"/>
+                <ellipse cx="100" cy="74" rx="20" ry="4" fill="#c9a96e" opacity="0.25"/>
+                <circle cx="100" cy="74" r="10" fill="none" stroke="#c9a96e" stroke-width="0.5" opacity="0.3"/>
+                <path d="M93 64 Q95 57 93 52" fill="none" stroke="#c9a96e" stroke-width="1" opacity="0.35" stroke-linecap="round"/>
+                <path d="M100 62 Q102 55 100 50" fill="none" stroke="#c9a96e" stroke-width="1" opacity="0.35" stroke-linecap="round"/>
+                <path d="M107 64 Q109 57 107 52" fill="none" stroke="#c9a96e" stroke-width="1" opacity="0.35" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-cat">Kopi Specialty</div>
+            <h3 class="menu-card-name">Coffee Latte</h3>
+            <p class="menu-card-desc">Espresso double shot dengan susu segar steamed, topped dengan latte art cantik. Creamy, rich, dan mellow.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">Rp25.000</span>
+              <button class="menu-card-btn" aria-label="Tambah ke keranjang">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="menu-card reveal reveal-delay-2" data-cat="makanan">
+          <div class="menu-card-img">
+            <div class="menu-card-img-inner">
+              <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;" aria-hidden="true">
+                <rect width="200" height="150" fill="#0d1208"/>
+                <ellipse cx="100" cy="115" rx="55" ry="8" fill="#4a3010" opacity="0.3"/>
+                <rect x="60" y="65" width="80" height="55" rx="6" fill="#3d2a10" stroke="#c9a96e" stroke-width="1" opacity="0.6"/>
+                <rect x="65" y="55" width="70" height="20" rx="4" fill="#4a3515" stroke="#c9a96e" stroke-width="0.8" opacity="0.5"/>
+                <circle cx="80" cy="80" r="6" fill="#c9a96e" opacity="0.4"/>
+                <circle cx="100" cy="83" r="8" fill="#c9a96e" opacity="0.35"/>
+                <circle cx="118" cy="80" r="5" fill="#c9a96e" opacity="0.4"/>
+                <text x="100" y="105" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#c9a96e" opacity="0.3">NASI GORENG</text>
+              </svg>
+            </div>
+            <div class="menu-card-badge">Popular</div>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-cat">Asian Delight</div>
+            <h3 class="menu-card-name">Nasi Goreng Spesial</h3>
+            <p class="menu-card-desc">Nasi goreng dengan bumbu rempah pilihan, telur mata sapi, ayam suwir, dan sambal matah segar. Wajib coba!</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">Rp35.000</span>
+              <button class="menu-card-btn" aria-label="Tambah ke keranjang">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="menu-card reveal reveal-delay-3" data-cat="makanan">
+          <div class="menu-card-img">
+            <div class="menu-card-img-inner">
+              <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;" aria-hidden="true">
+                <rect width="200" height="150" fill="#0a0d10"/>
+                <ellipse cx="100" cy="120" rx="60" ry="10" fill="#203040" opacity="0.3"/>
+                <rect x="55" y="55" width="90" height="65" rx="8" fill="#1a2535" stroke="#6ab4c9" stroke-width="1" opacity="0.5"/>
+                <path d="M70 80 L90 70 L110 80 L130 70" fill="none" stroke="#c9a96e" stroke-width="1.5" opacity="0.5" stroke-linejoin="round"/>
+                <path d="M70 90 L90 80 L110 90 L130 80" fill="none" stroke="#c9a96e" stroke-width="1" opacity="0.35"/>
+                <text x="100" y="110" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#c9a96e" opacity="0.3">PASTA</text>
+              </svg>
+            </div>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-cat">Western</div>
+            <h3 class="menu-card-name">Aglio Olio Pasta</h3>
+            <p class="menu-card-desc">Pasta spaghetti dengan bawang putih, olive oil, chili flakes, parsley segar, dan parmesan cheese premium.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">Rp42.000</span>
+              <button class="menu-card-btn" aria-label="Tambah ke keranjang">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="menu-card reveal" data-cat="minuman">
+          <div class="menu-card-img">
+            <div class="menu-card-img-inner">
+              <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;" aria-hidden="true">
+                <rect width="200" height="150" fill="#050d10"/>
+                <path d="M85 50 L80 120 L120 120 L115 50 Z" fill="#0d2535" stroke="#4ab8d4" stroke-width="1" opacity="0.6"/>
+                <rect x="80" y="50" width="40" height="6" rx="3" fill="#0d2a3d" opacity="0.8"/>
+                <ellipse cx="100" cy="75" rx="15" ry="4" fill="#4ab8d4" opacity="0.2"/>
+                <rect x="82" y="100" width="36" height="12" rx="2" fill="#4ab8d4" opacity="0.15"/>
+                <line x1="100" y1="42" x2="100" y2="20" stroke="#4ab8d4" stroke-width="1.5" stroke-dasharray="2 2" opacity="0.4" stroke-linecap="round"/>
+                <circle cx="100" cy="17" r="3" fill="#4ab8d4" opacity="0.4"/>
+              </svg>
+            </div>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-cat">Minuman Segar</div>
+            <h3 class="menu-card-name">Vietnam Drip Iced</h3>
+            <p class="menu-card-desc">Kopi robusta Vietnam yang kuat, diteteskan perlahan di atas es batu dan susu kental manis. Manis, pahit, sempurna.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">Rp22.000</span>
+              <button class="menu-card-btn" aria-label="Tambah ke keranjang">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="menu-card reveal reveal-delay-1" data-cat="dessert">
+          <div class="menu-card-img">
+            <div class="menu-card-img-inner">
+              <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;" aria-hidden="true">
+                <rect width="200" height="150" fill="#100808"/>
+                <rect x="65" y="70" width="70" height="50" rx="6" fill="#2a1010" stroke="#c96e6e" stroke-width="1" opacity="0.6"/>
+                <path d="M65 82 Q100 70 135 82" fill="#3d1515" stroke="#c96e6e" stroke-width="0.8" opacity="0.5"/>
+                <circle cx="88" cy="62" r="12" fill="#2a1010" stroke="#c96e6e" stroke-width="1" opacity="0.6"/>
+                <circle cx="112" cy="60" r="10" fill="#2a1010" stroke="#c96e6e" stroke-width="1" opacity="0.5"/>
+                <circle cx="100" cy="58" r="8" fill="#2a1010" stroke="#c96e6e" stroke-width="1" opacity="0.5"/>
+              </svg>
+            </div>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-cat">Dessert</div>
+            <h3 class="menu-card-name">Japanese Toast</h3>
+            <p class="menu-card-desc">Roti milk bread Jepang tebal dengan mentega, madu, whipped cream, dan taburan cokelat. Manis memanjakan.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">Rp30.000</span>
+              <button class="menu-card-btn" aria-label="Tambah ke keranjang">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 7 -->
+        <article class="menu-card reveal reveal-delay-2" data-cat="makanan">
+          <div class="menu-card-img">
+            <div class="menu-card-img-inner">
+              <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;" aria-hidden="true">
+                <rect width="200" height="150" fill="#0d0a05"/>
+                <rect x="60" y="55" width="80" height="70" rx="8" fill="#2a1f05" stroke="#c9a96e" stroke-width="1" opacity="0.6"/>
+                <ellipse cx="100" cy="75" rx="28" ry="10" fill="#3d2e0a" opacity="0.8"/>
+                <circle cx="85" cy="80" r="5" fill="#c9a96e" opacity="0.3"/>
+                <circle cx="100" cy="85" r="7" fill="#c9a96e" opacity="0.25"/>
+                <circle cx="115" cy="80" r="4" fill="#c9a96e" opacity="0.3"/>
+                <text x="100" y="110" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#c9a96e" opacity="0.3">RICE BOWL</text>
+              </svg>
+            </div>
+            <div class="menu-card-badge">New</div>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-cat">Rice Bowl</div>
+            <h3 class="menu-card-name">Rice Bowl Ayam Teriyaki</h3>
+            <p class="menu-card-desc">Nasi putih hangat dengan ayam teriyaki glazed, salad segar, dan saus sesame. Sehat, lezat, mengenyangkan.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">Rp38.000</span>
+              <button class="menu-card-btn" aria-label="Tambah ke keranjang">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 8 -->
+        <article class="menu-card reveal reveal-delay-3" data-cat="kopi">
+          <div class="menu-card-img">
+            <div class="menu-card-img-inner">
+              <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;" aria-hidden="true">
+                <rect width="200" height="150" fill="#050505"/>
+                <ellipse cx="100" cy="110" rx="40" ry="6" fill="#c9a96e" opacity="0.1"/>
+                <path d="M75 70 Q75 105 100 105 Q125 105 125 70 Z" fill="#1a0f00" stroke="#c9a96e" stroke-width="1.2" opacity="0.8"/>
+                <rect x="73" y="60" width="54" height="12" rx="4" fill="#2a1a00" stroke="#c9a96e" stroke-width="1" opacity="0.6"/>
+                <ellipse cx="100" cy="70" rx="25" ry="5" fill="#c9a96e" opacity="0.35"/>
+                <!-- Latte art heart -->
+                <path d="M92 66 Q92 62 96 62 Q100 62 100 66 Q100 62 104 62 Q108 62 108 66 Q108 72 100 78 Z" fill="#c9a96e" opacity="0.2"/>
+              </svg>
+            </div>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-cat">Kopi Specialty</div>
+            <h3 class="menu-card-name">Kopi Tubruk Premium</h3>
+            <p class="menu-card-desc">Kopi hitam tradisional Jawa dengan biji pilihan grade A, diseduh dengan air suhu tepat. Pahit sempurna, aroma kuat.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">Rp15.000</span>
+              <button class="menu-card-btn" aria-label="Tambah ke keranjang">+</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================
+       WHY US
+  ===================== -->
+  <section class="whyus-section" aria-labelledby="whyus-title">
+    <div class="container">
+      <div class="whyus-grid">
+        <div>
+          <span class="section-tag reveal">Keunggulan</span>
+          <h2 class="section-title reveal reveal-delay-1" id="whyus-title">
+            Kenapa Memilih<br><em>Jarak Coffee?</em>
+          </h2>
+          <p class="section-subtitle reveal reveal-delay-2" style="margin-top: 20px;">
+            Kami hadir bukan sekadar tempat makan dan minum, melainkan ruang untuk merasakan ketenangan, kreativitas, dan kebersamaan.
+          </p>
+        </div>
+
+        <div class="whyus-features reveal reveal-delay-2">
+          <div class="whyus-feature">
+            <div class="whyus-feature-num">01</div>
+            <div class="whyus-feature-icon">🏆</div>
+            <div class="whyus-feature-title">Kualitas Terbaik</div>
+            <div class="whyus-feature-desc">Bahan baku segar dipilih setiap hari, kopi specialty dari petani lokal terpercaya dengan standar kualitas tinggi.</div>
+          </div>
+          <div class="whyus-feature">
+            <div class="whyus-feature-num">02</div>
+            <div class="whyus-feature-icon">💰</div>
+            <div class="whyus-feature-title">Harga Terjangkau</div>
+            <div class="whyus-feature-desc">Harga bersahabat untuk semua kalangan tanpa mengorbankan kualitas. Hemat di kantong, puas di lidah.</div>
+          </div>
+          <div class="whyus-feature">
+            <div class="whyus-feature-num">03</div>
+            <div class="whyus-feature-icon">⚡</div>
+            <div class="whyus-feature-title">Pelayanan Cepat</div>
+            <div class="whyus-feature-desc">Tim kami berkomitmen melayani dengan cepat, ramah, dan profesional. Waktu Anda sangat berharga bagi kami.</div>
+          </div>
+          <div class="whyus-feature">
+            <div class="whyus-feature-num">04</div>
+            <div class="whyus-feature-icon">✨</div>
+            <div class="whyus-feature-title">Produk Higienis</div>
+            <div class="whyus-feature-desc">Dapur bersih dengan standar kebersihan tinggi. Semua menu dijamin halal dan disiapkan secara higienis.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================
+       TESTIMONIALS
+  ===================== -->
+  <section class="testimonials-section" aria-labelledby="testimonials-title">
+    <div class="container">
+      <div class="testimonials-header">
+        <span class="section-tag reveal">Testimoni</span>
+        <h2 class="section-title reveal reveal-delay-1" id="testimonials-title">
+          Kata Mereka<br><em>Tentang Kami</em>
+        </h2>
+      </div>
+
+      <div class="testimonials-slider">
+        <div class="testimonials-track" id="testimonials-track">
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote">&ldquo;</div>
+            <p class="testimonial-text">Tempatnya nyaman banget buat kerja atau nongki sambil menikmati pemandangan sawah. Kopinya enak, apalagi V60-nya. Pelayanan ramah dan cepat. Wajib balik lagi!</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">R</div>
+              <div>
+                <div class="testimonial-info-name">Rizky Pratama</div>
+                <div class="testimonial-info-role">Mahasiswa, Semarang</div>
+              </div>
+              <div class="testimonial-stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote">&ldquo;</div>
+            <p class="testimonial-text">Sudah 5 tahun buka dan konsisten enak. Saya suka banget sama suasananya yang tenang dan asri. Rice bowl-nya selalu jadi favorit keluarga kami setiap berkunjung ke Batang.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">S</div>
+              <div>
+                <div class="testimonial-info-name">Sari Wulandari</div>
+                <div class="testimonial-info-role">Ibu Rumah Tangga, Batang</div>
+              </div>
+              <div class="testimonial-stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote">&ldquo;</div>
+            <p class="testimonial-text">Hidden gem yang beneran tersembunyi! Nggak nyangka ada kafe sekeren ini di Limpung. Pasta dan kopi latte-nya juara. Live music malamnya bikin makin betah duduk berlama-lama.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">A</div>
+              <div>
+                <div class="testimonial-info-name">Ananda Kusuma</div>
+                <div class="testimonial-info-role">Content Creator, Pekalongan</div>
+              </div>
+              <div class="testimonial-stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote">&ldquo;</div>
+            <p class="testimonial-text">Pertama kali ke sini diajak teman dan langsung jatuh cinta sama tempat ini. View sawahnya bikin pikiran fresh. Harganya sangat terjangkau untuk kualitas sekelas ini. Highly recommended!</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">F</div>
+              <div>
+                <div class="testimonial-info-name">Fadhil Rahman</div>
+                <div class="testimonial-info-role">Pekerja Kantoran, Kendal</div>
+              </div>
+              <div class="testimonial-stars">★★★★☆</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote">&ldquo;</div>
+            <p class="testimonial-text">Japanese toast-nya omg so good! Foto-foto di sini juga hasilnya bagus banget, banyak spot estetik. Kopi Vietnam Drip-nya refreshing banget buat siang hari. Pasti balik lagi!</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">D</div>
+              <div>
+                <div class="testimonial-info-name">Dian Permatasari</div>
+                <div class="testimonial-info-role">Food Blogger, Batang</div>
+              </div>
+              <div class="testimonial-stars">★★★★★</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Slider Controls -->
+      <div class="slider-controls">
+        <button class="slider-btn" id="slider-prev" aria-label="Sebelumnya">←</button>
+        <div class="slider-dots">
+          <button class="slider-dot active" aria-label="Slide 1"></button>
+          <button class="slider-dot" aria-label="Slide 2"></button>
+          <button class="slider-dot" aria-label="Slide 3"></button>
+        </div>
+        <button class="slider-btn" id="slider-next" aria-label="Berikutnya">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================
+       FOOTER
+  ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div>
+          <div class="footer-brand-logo">Jarak Coffee</div>
+          <div class="footer-brand-tagline">& Eatery · Est. 2019</div>
+          <p class="footer-brand-desc">Hidden Gem Cozy Culinary di tengah hamparan sawah Limpung, Batang. Tempat terbaik untuk bersantai, bekerja, dan merayakan momen bersama.</p>
+          <div class="footer-socials">
+            <a href="https://www.tiktok.com/@jarakcoffee.eatery" class="footer-social" aria-label="TikTok Jarak Coffee" target="_blank" rel="noopener">T</a>
+            <a href="#" class="footer-social" aria-label="Instagram Jarak Coffee">IG</a>
+            <a href="https://wa.me/6287771754321" class="footer-social" aria-label="WhatsApp Jarak Coffee" target="_blank" rel="noopener">WA</a>
+          </div>
+        </div>
+
+        <!-- Nav -->
+        <div>
+          <div class="footer-col-title">Navigasi</div>
+          <ul class="footer-links">
+            <li><a href="index.html">→ Beranda</a></li>
+            <li><a href="about.html">→ Tentang Kami</a></li>
+            <li><a href="service.html">→ Layanan</a></li>
+            <li><a href="contact.html">→ Kontak</a></li>
+            <li><a href="login.html">→ Login</a></li>
+          </ul>
+        </div>
+
+        <!-- Menu -->
+        <div>
+          <div class="footer-col-title">Menu Populer</div>
+          <ul class="footer-links">
+            <li><a href="service.html">→ Kopi V60</a></li>
+            <li><a href="service.html">→ Coffee Latte</a></li>
+            <li><a href="service.html">→ Nasi Goreng Spesial</a></li>
+            <li><a href="service.html">→ Rice Bowl</a></li>
+            <li><a href="service.html">→ Japanese Toast</a></li>
+          </ul>
+        </div>
+
+        <!-- Info -->
+        <div>
+          <div class="footer-col-title">Informasi</div>
+          <div class="footer-info-item">
+            <span class="footer-info-icon">📍</span>
+            <span>Sigelap, Ngaliyan, Kec. Limpung, Kabupaten Batang, Jawa Tengah 51271</span>
+          </div>
+          <div class="footer-info-item">
+            <span class="footer-info-icon">🕙</span>
+            <span>Senin – Minggu<br>10.00 – 23.00 WIB</span>
+          </div>
+          <div class="footer-info-item">
+            <span class="footer-info-icon">📞</span>
+            <a href="tel:+6287771754321" style="color: inherit;">+62 877-7175-4321</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Jarak Coffee & Eatery. Semua hak dilindungi.</p>
+        <p>Dibuat dengan ♥ di Batang, Jawa Tengah</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

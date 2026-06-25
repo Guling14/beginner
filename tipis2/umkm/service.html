@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Layanan Kami — Jarak Coffee & Eatery</title>
+  <meta name="description" content="Layanan lengkap Jarak Coffee & Eatery: dine-in, catering, delivery, reservasi, dan pemesanan online. Temukan semua yang kami tawarkan." />
+  <meta property="og:title" content="Layanan — Jarak Coffee & Eatery" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="loading-screen" id="loading-screen">
+    <div class="loading-logo">Jarak Coffee</div>
+    <div class="loading-bar"></div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-main">Jarak Coffee</span>
+        <span class="nav-logo-sub">& Eatery</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle tema">☀</button>
+        <a href="login.html" class="btn-nav-login">Login</a>
+        <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="service.html">Service</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Service</span>
+      </nav>
+      <span class="section-tag reveal">Layanan Kami</span>
+      <h1 class="section-title reveal reveal-delay-1">
+        Semua yang Anda<br><em>Butuhkan</em>
+      </h1>
+      <p class="section-subtitle reveal reveal-delay-2" style="margin-top: 16px;">
+        Dari dine-in yang nyaman hingga catering untuk acara spesial Anda — kami siap melayani dengan sepenuh hati.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="services-grid-section">
+    <div class="container">
+      <div class="services-main-grid">
+
+        <div class="service-card reveal">
+          <span class="service-card-num">01</span>
+          <div class="service-card-icon">🪑</div>
+          <h2 class="service-card-title">Dine-In Premium</h2>
+          <p class="service-card-desc">Nikmati pengalaman makan yang sesungguhnya di kafe kami. Suasana outdoor dengan view sawah dan indoor yang ber-AC nyaman tersedia untuk semua selera.</p>
+          <div class="service-card-features">
+            <div class="service-card-feature">Indoor & outdoor seating area</div>
+            <div class="service-card-feature">View sawah dan alam terbuka</div>
+            <div class="service-card-feature">Live music setiap malam hari</div>
+            <div class="service-card-feature">WiFi gratis berkecepatan tinggi</div>
+            <div class="service-card-feature">Area parkir luas dan aman</div>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-delay-1">
+          <span class="service-card-num">02</span>
+          <div class="service-card-icon">📦</div>
+          <h2 class="service-card-title">Pemesanan Online</h2>
+          <p class="service-card-desc">Pesan menu favorit Anda melalui WhatsApp kami. Konfirmasi cepat, pembayaran fleksibel, dan siap dalam waktu yang telah ditentukan.</p>
+          <div class="service-card-features">
+            <div class="service-card-feature">Pesan via WhatsApp mudah</div>
+            <div class="service-card-feature">Konfirmasi otomatis real-time</div>
+            <div class="service-card-feature">Pembayaran tunai & transfer</div>
+            <div class="service-card-feature">Pickup & delivery tersedia</div>
+            <div class="service-card-feature">Promo & diskon member</div>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <span class="service-card-num">03</span>
+          <div class="service-card-icon">🎊</div>
+          <h2 class="service-card-title">Catering & Event</h2>
+          <p class="service-card-desc">Percayakan urusan makan di acara spesial Anda kepada kami. Wedding, ulang tahun, gathering kantor, arisan — kami siap melayani dengan profesional.</p>
+          <div class="service-card-features">
+            <div class="service-card-feature">Paket catering custom</div>
+            <div class="service-card-feature">Minimum order 20 pax</div>
+            <div class="service-card-feature">Tim delivery berpengalaman</div>
+            <div class="service-card-feature">Konsultasi menu gratis</div>
+            <div class="service-card-feature">Peralatan makan tersedia</div>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-delay-1">
+          <span class="service-card-num">04</span>
+          <div class="service-card-icon">🚗</div>
+          <h2 class="service-card-title">Delivery Lokal</h2>
+          <p class="service-card-desc">Malas keluar rumah? Tenang, kami antar! Layanan delivery ke seluruh wilayah Kecamatan Limpung dan sekitarnya dengan ongkos kirim terjangkau.</p>
+          <div class="service-card-features">
+            <div class="service-card-feature">Jangkauan area Kec. Limpung</div>
+            <div class="service-card-feature">Minimum order Rp50.000</div>
+            <div class="service-card-feature">Estimasi 30–60 menit</div>
+            <div class="service-card-feature">Packaging rapi & aman</div>
+            <div class="service-card-feature">Tracking via WhatsApp</div>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <span class="service-card-num">05</span>
+          <div class="service-card-icon">📅</div>
+          <h2 class="service-card-title">Reservasi Meja</h2>
+          <p class="service-card-desc">Hindari antrian di waktu ramai dengan melakukan reservasi meja terlebih dahulu. Tersedia untuk dine-in reguler maupun acara khusus.</p>
+          <div class="service-card-features">
+            <div class="service-card-feature">Reservasi via WhatsApp</div>
+            <div class="service-card-feature">Tersedia spot VIP outdoor</div>
+            <div class="service-card-feature">Dekorasi ulang tahun</div>
+            <div class="service-card-feature">Tanpa biaya tambahan</div>
+            <div class="service-card-feature">Konfirmasi H-1</div>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-delay-1">
+          <span class="service-card-num">06</span>
+          <div class="service-card-icon">☕</div>
+          <h2 class="service-card-title">Coffee Workshop</h2>
+          <p class="service-card-desc">Pelajari seni meracik kopi specialty bersama barista profesional kami. Workshop tersedia untuk umum setiap hari Sabtu dan bisa di-request khusus.</p>
+          <div class="service-card-features">
+            <div class="service-card-feature">Belajar metode V60 & Pour Over</div>
+            <div class="service-card-feature">Materi dasar kopi specialty</div>
+            <div class="service-card-feature">Dipandu barista bersertifikat</div>
+            <div class="service-card-feature">Maksimal 10 peserta/sesi</div>
+            <div class="service-card-feature">Sertifikat partisipasi</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Lengkap Section -->
+  <section style="padding: var(--section-pad) 0; background: var(--bg-2);">
+    <div class="container">
+      <div style="text-align:center; margin-bottom: 64px;">
+        <span class="section-tag reveal" style="display:block;text-align:center;">Daftar Menu</span>
+        <h2 class="section-title reveal reveal-delay-1" style="text-align:center;">
+          Menu <em>Lengkap Kami</em>
+        </h2>
+      </div>
+
+      <!-- Menu Categories -->
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px;" class="menu-full-grid">
+
+        <!-- Coffee -->
+        <div class="reveal">
+          <h3 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--gold); margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid var(--border);">☕ Kopi</h3>
+          <div style="display: flex; flex-direction: column; gap: 12px;">
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04);">
+              <div><div style="font-size:0.9rem;font-weight:500;">V60 Single Origin</div><div style="font-size:0.75rem;color:var(--text-muted);">Arabika lokal pilihan</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp28.000</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04);">
+              <div><div style="font-size:0.9rem;font-weight:500;">Espresso</div><div style="font-size:0.75rem;color:var(--text-muted);">Single/double shot</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp18.000</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04);">
+              <div><div style="font-size:0.9rem;font-weight:500;">Coffee Latte</div><div style="font-size:0.75rem;color:var(--text-muted);">Creamy & rich</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp25.000</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04);">
+              <div><div style="font-size:0.9rem;font-weight:500;">Vietnam Drip Iced</div><div style="font-size:0.75rem;color:var(--text-muted);">Robusta Vietnam</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp22.000</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04);">
+              <div><div style="font-size:0.9rem;font-weight:500;">Kopi Tubruk</div><div style="font-size:0.75rem;color:var(--text-muted);">Tradisional Jawa</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp15.000</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;">
+              <div><div style="font-size:0.9rem;font-weight:500;">Cappuccino</div><div style="font-size:0.75rem;color:var(--text-muted);">Classic Italian</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp23.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Food -->
+        <div class="reveal reveal-delay-1">
+          <h3 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--gold); margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid var(--border);">🍽 Makanan</h3>
+          <div style="display: flex; flex-direction: column; gap: 12px;">
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04);">
+              <div><div style="font-size:0.9rem;font-weight:500;">Nasi Goreng Spesial</div><div style="font-size:0.75rem;color:var(--text-muted);">Ayam + telur mata sapi</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp35.000</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04);">
+              <div><div style="font-size:0.9rem;font-weight:500;">Rice Bowl Teriyaki</div><div style="font-size:0.75rem;color:var(--text-muted);">Ayam teriyaki glazed</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp38.000</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04);">
+              <div><div style="font-size:0.9rem;font-weight:500;">Pasta Aglio Olio</div><div style="font-size:0.75rem;color:var(--text-muted);">Western, creamy</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp42.000</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04);">
+              <div><div style="font-size:0.9rem;font-weight:500;">Kwetiaw Goreng</div><div style="font-size:0.75rem;color:var(--text-muted);">Asian delight</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp32.000</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04);">
+              <div><div style="font-size:0.9rem;font-weight:500;">Blooming Salad</div><div style="font-size:0.75rem;color:var(--text-muted);">Fresh & healthy</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp28.000</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;">
+              <div><div style="font-size:0.9rem;font-weight:500;">Chicken Steak</div><div style="font-size:0.75rem;color:var(--text-muted);">Signature menu</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp55.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Drinks & Dessert -->
+        <div class="reveal reveal-delay-2">
+          <h3 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--gold); margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid var(--border);">🍹 Minuman & Dessert</h3>
+          <div style="display: flex; flex-direction: column; gap: 12px;">
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04);">
+              <div><div style="font-size:0.9rem;font-weight:500;">Matcha Latte</div><div style="font-size:0.75rem;color:var(--text-muted);">Premium japanese matcha</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp28.000</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04);">
+              <div><div style="font-size:0.9rem;font-weight:500;">Taro Milk Tea</div><div style="font-size:0.75rem;color:var(--text-muted);">Creamy & sweet</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp25.000</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04);">
+              <div><div style="font-size:0.9rem;font-weight:500;">Lemon Tea Iced</div><div style="font-size:0.75rem;color:var(--text-muted);">Segar & refreshing</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp18.000</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04);">
+              <div><div style="font-size:0.9rem;font-weight:500;">Japanese Toast</div><div style="font-size:0.75rem;color:var(--text-muted);">Dessert, sweet</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp30.000</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04);">
+              <div><div style="font-size:0.9rem;font-weight:500;">Donat Glazed</div><div style="font-size:0.75rem;color:var(--text-muted);">Fresh baked daily</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp18.000</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;">
+              <div><div style="font-size:0.9rem;font-weight:500;">Share & Bites</div><div style="font-size:0.75rem;color:var(--text-muted);">Cemilan untuk berbagi</div></div>
+              <span style="color:var(--gold);font-family:var(--font-display);font-size:1rem;">Rp22.000</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align:center;margin-top:48px;" class="reveal">
+        <p style="color:var(--text-muted);font-size:0.82rem;margin-bottom:20px;">* Harga dapat berubah sewaktu-waktu. Semua menu tidak mengandung daging babi (Halal).</p>
+        <a href="https://wa.me/6287771754321?text=Halo,%20saya%20ingin%20memesan%20menu%20Jarak%20Coffee" class="btn btn-primary" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 16px;">
+        <span class="section-tag reveal" style="display:block;text-align:center;">FAQ</span>
+      </div>
+      <h2 class="section-title reveal reveal-delay-1" style="text-align:center; margin-bottom: 16px;">
+        Pertanyaan yang <em>Sering Ditanyakan</em>
+      </h2>
+
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Apakah Jarak Coffee & Eatery buka setiap hari?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Ya, kami buka setiap hari (Senin–Minggu) mulai pukul 10.00 hingga 23.00 WIB, termasuk hari libur nasional. Namun kami sarankan untuk menghubungi kami terlebih dahulu di hari libur besar untuk memastikan operasional.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Apakah menyediakan layanan delivery?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Ya, kami menyediakan layanan delivery untuk area Kecamatan Limpung dan sekitarnya. Pemesanan dapat dilakukan melalui WhatsApp kami di +62 877-7175-4321. Minimal order Rp50.000 dan estimasi pengiriman 30–60 menit.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Bagaimana cara melakukan reservasi?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Reservasi dapat dilakukan melalui WhatsApp kami minimal H-1 sebelum tanggal kunjungan. Sertakan informasi: nama, jumlah tamu, tanggal & waktu, dan kebutuhan khusus (jika ada seperti dekorasi ulang tahun). Reservasi gratis tanpa biaya tambahan.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Apakah semua menu halal?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Ya, Jarak Coffee & Eatery tidak menyajikan menu daging babi (non-babi). Semua menu kami disiapkan dengan bahan-bahan halal dan higienis. Kami berkomitmen untuk memastikan semua tamu dapat menikmati hidangan kami dengan nyaman.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Apakah tersedia WiFi gratis?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Ya, kami menyediakan WiFi gratis berkecepatan tinggi untuk semua tamu. Password WiFi akan diberikan saat pemesanan. Cocok untuk bekerja atau belajar sambil menikmati kopi di sini.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Berapa kapasitas untuk acara/event?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Kami dapat mengakomodasi acara hingga 100 orang untuk indoor dan outdoor area. Untuk acara besar, kami menyarankan untuk melakukan reservasi minimal 7 hari sebelumnya dan berkonsultasi dengan tim kami terkait detail acara dan menu catering.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding: var(--section-pad) 0; text-align: center;">
+    <div class="container">
+      <h2 class="section-title reveal" style="margin-bottom: 24px;">
+        Siap Memesan? <em>Hubungi Kami</em>
+      </h2>
+      <p style="color:var(--text-muted);max-width:440px;margin:0 auto 40px;font-size:0.9rem;line-height:1.8;" class="reveal reveal-delay-1">
+        Tim kami siap membantu Anda 10.00–23.00 WIB. Respon cepat via WhatsApp!
+      </p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;" class="reveal reveal-delay-2">
+        <a href="https://wa.me/6287771754321" class="btn btn-primary" target="_blank" rel="noopener">💬 WhatsApp Kami</a>
+        <a href="contact.html" class="btn btn-outline">Form Kontak →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-logo">Jarak Coffee</div>
+          <div class="footer-brand-tagline">& Eatery · Est. 2019</div>
+          <p class="footer-brand-desc">Hidden Gem Cozy Culinary di tengah hamparan sawah Limpung, Batang.</p>
+          <div class="footer-socials">
+            <a href="https://www.tiktok.com/@jarakcoffee.eatery" class="footer-social" target="_blank" rel="noopener">T</a>
+            <a href="#" class="footer-social">IG</a>
+            <a href="https://wa.me/6287771754321" class="footer-social" target="_blank" rel="noopener">WA</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Navigasi</div>
+          <ul class="footer-links">
+            <li><a href="index.html">→ Beranda</a></li>
+            <li><a href="about.html">→ Tentang Kami</a></li>
+            <li><a href="service.html">→ Layanan</a></li>
+            <li><a href="contact.html">→ Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Layanan</div>
+          <ul class="footer-links">
+            <li><a href="#">→ Dine-In</a></li>
+            <li><a href="#">→ Catering</a></li>
+            <li><a href="#">→ Delivery</a></li>
+            <li><a href="#">→ Reservasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Informasi</div>
+          <div class="footer-info-item">
+            <span class="footer-info-icon">📍</span>
+            <span>Sigelap, Ngaliyan, Kec. Limpung, Batang, Jawa Tengah 51271</span>
+          </div>
+          <div class="footer-info-item">
+            <span class="footer-info-icon">🕙</span>
+            <span>10.00 – 23.00 WIB</span>
+          </div>
+          <div class="footer-info-item">
+            <span class="footer-info-icon">📞</span>
+            <a href="tel:+6287771754321" style="color:inherit;">+62 877-7175-4321</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Jarak Coffee & Eatery. Semua hak dilindungi.</p>
+        <p>Dibuat dengan ♥ di Batang, Jawa Tengah</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <style>
+    @media (max-width: 768px) {
+      .menu-full-grid { grid-template-columns: 1fr !important; }
+    }
+    @media (max-width: 1024px) {
+      .menu-full-grid { grid-template-columns: 1fr 1fr !important; }
+    }
+  </style>
+</body>
+</html>

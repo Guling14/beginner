@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — Jarak Coffee & Eatery</title>
+  <meta name="description" content="Masuk ke akun Jarak Coffee & Eatery untuk akses reservasi, promo eksklusif, dan lebih banyak lagi." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loading-screen" id="loading-screen">
+    <div class="loading-logo">Jarak Coffee</div>
+    <div class="loading-bar"></div>
+  </div>
+
+  <div class="login-page">
+
+    <!-- LEFT: Form Panel -->
+    <div class="login-side">
+
+      <!-- Logo -->
+      <div>
+        <a href="index.html" class="login-logo" aria-label="Kembali ke beranda">Jarak Coffee</a>
+        <div class="login-logo-sub">& Eatery · Est. 2019</div>
+      </div>
+
+      <!-- Theme toggle (small, top right of panel) -->
+      <button class="theme-toggle login-theme-toggle" aria-label="Toggle tema" style="position:absolute;top:28px;right:28px;">☀</button>
+
+      <!-- Greeting -->
+      <div>
+        <h1 class="login-title">Selamat<br>Datang Kembali</h1>
+        <p class="login-subtitle">Masuk untuk akses reservasi & promo eksklusif</p>
+      </div>
+
+      <!-- Form -->
+      <form class="login-form" id="login-form" novalidate>
+
+        <div class="form-group">
+          <label class="form-label" for="login-email">Email</label>
+          <input
+            class="form-input"
+            type="email"
+            id="login-email"
+            name="email"
+            placeholder="nama@email.com"
+            autocomplete="email"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="password">Kata Sandi</label>
+          <div style="position:relative;">
+            <input
+              class="form-input"
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Minimal 8 karakter"
+              autocomplete="current-password"
+              required
+              style="padding-right:48px;"
+            />
+            <button type="button" class="form-input-icon" id="toggle-password" aria-label="Tampilkan kata sandi">👁</button>
+          </div>
+        </div>
+
+        <div class="form-options">
+          <label class="checkbox-wrap">
+            <input type="checkbox" id="remember-me" name="remember" />
+            <span>Ingat saya</span>
+          </label>
+          <a href="#" class="forgot-link">Lupa kata sandi?</a>
+        </div>
+
+        <button class="login-btn" type="submit">Masuk</button>
+
+        <div class="login-divider">
+          <span>atau lanjutkan dengan</span>
+        </div>
+
+        <button type="button" class="google-btn">
+          <svg class="google-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+          </svg>
+          Lanjutkan dengan Google
+        </button>
+
+      </form>
+
+      <p class="login-register">
+        Belum punya akun?
+        <a href="#" id="show-register">Daftar sekarang</a>
+      </p>
+
+    </div>
+
+    <!-- RIGHT: Visual Panel -->
+    <div class="login-bg" aria-hidden="true">
+      <div class="login-bg-orb login-bg-orb-1"></div>
+      <div class="login-bg-orb login-bg-orb-2"></div>
+
+      <!-- Decorative coffee SVG -->
+      <div class="login-bg-illustration">
+        <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" style="width:280px;height:280px;opacity:0.18;" aria-hidden="true">
+          <defs>
+            <radialGradient id="cupGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#c9a96e" stop-opacity="0.8"/>
+              <stop offset="100%" stop-color="#c9a96e" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <!-- Saucer -->
+          <ellipse cx="250" cy="370" rx="140" ry="24" fill="#c9a96e" opacity="0.25"/>
+          <!-- Cup body -->
+          <path d="M155 260 Q155 370 250 370 Q345 370 345 260 Z" fill="#c9a96e" opacity="0.3"/>
+          <!-- Cup top ellipse -->
+          <ellipse cx="250" cy="260" rx="95" ry="18" fill="#c9a96e" opacity="0.4"/>
+          <!-- Handle -->
+          <path d="M345 295 Q395 295 395 320 Q395 345 345 345" fill="none" stroke="#c9a96e" stroke-width="10" stroke-linecap="round" opacity="0.4"/>
+          <!-- Coffee surface -->
+          <ellipse cx="250" cy="262" rx="80" ry="14" fill="#8a6020" opacity="0.6"/>
+          <!-- Steam 1 -->
+          <path d="M210 240 Q215 220 210 200 Q205 180 210 160" fill="none" stroke="#c9a96e" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+          <!-- Steam 2 -->
+          <path d="M250 230 Q256 208 250 188 Q244 168 250 148" fill="none" stroke="#c9a96e" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+          <!-- Steam 3 -->
+          <path d="M290 240 Q296 220 290 200 Q284 180 290 160" fill="none" stroke="#c9a96e" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+          <!-- Stars/dots decoration -->
+          <circle cx="100" cy="120" r="2" fill="#c9a96e" opacity="0.4"/>
+          <circle cx="130" cy="80" r="1.5" fill="#c9a96e" opacity="0.3"/>
+          <circle cx="400" cy="100" r="2.5" fill="#c9a96e" opacity="0.35"/>
+          <circle cx="380" cy="150" r="1.5" fill="#c9a96e" opacity="0.25"/>
+          <circle cx="420" cy="200" r="2" fill="#c9a96e" opacity="0.3"/>
+        </svg>
+      </div>
+
+      <!-- Quote -->
+      <div class="login-bg-text">
+        <p class="login-bg-quote">
+          Secangkir kopi bisa<br>mengubah <em>hari biasa</em><br>menjadi luar biasa.
+        </p>
+        <p class="login-bg-author">— Filosofi Jarak Coffee, Limpung Batang</p>
+      </div>
+
+      <!-- Floating info card -->
+      <div class="login-float-card">
+        <div class="login-float-card-dot"></div>
+        <div>
+          <div style="font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:2px;">Status</div>
+          <div style="font-size:0.85rem;font-weight:500;">Buka hari ini · 10.00 – 23.00</div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+  <!-- Extra login-specific JS (register toggle, form feedback) -->
+  <script>
+    // Register toggle (switch between login & register mode)
+    const showRegisterLink = document.getElementById('show-register');
+    const loginTitle = document.querySelector('.login-title');
+    const loginSubtitle = document.querySelector('.login-subtitle');
+    const loginBtn = document.querySelector('.login-btn');
+    const registerP = document.querySelector('.login-register');
+    let isRegister = false;
+
+    if (showRegisterLink) {
+      showRegisterLink.addEventListener('click', (e) => {
+        e.preventDefault();
+        isRegister = !isRegister;
+
+        if (isRegister) {
+          loginTitle.innerHTML = 'Buat<br>Akun Baru';
+          loginSubtitle.textContent = 'Daftar gratis dan nikmati promo eksklusif member';
+          loginBtn.textContent = 'Daftar Sekarang';
+          showRegisterLink.textContent = 'Sudah punya akun? Masuk';
+        } else {
+          loginTitle.innerHTML = 'Selamat<br>Datang Kembali';
+          loginSubtitle.textContent = 'Masuk untuk akses reservasi & promo eksklusif';
+          loginBtn.textContent = 'Masuk';
+          showRegisterLink.textContent = 'Daftar sekarang';
+        }
+      });
+    }
+
+    // Form submit feedback
+    const loginForm = document.getElementById('login-form');
+    if (loginForm) {
+      loginForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const btn = loginForm.querySelector('.login-btn');
+        const original = btn.textContent;
+        btn.disabled = true;
+        btn.textContent = 'Memproses...';
+        setTimeout(() => {
+          btn.textContent = '✓ Berhasil!';
+          btn.style.background = '#22c55e';
+          setTimeout(() => {
+            btn.textContent = original;
+            btn.style.background = '';
+            btn.disabled = false;
+          }, 2500);
+        }, 1400);
+      });
+    }
+
+    // Google button feedback
+    document.querySelector('.google-btn').addEventListener('click', function() {
+      this.textContent = 'Menghubungkan...';
+      this.disabled = true;
+      setTimeout(() => {
+        this.innerHTML = `<svg class="google-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg> Lanjutkan dengan Google`;
+        this.disabled = false;
+      }, 1000);
+    });
+  </script>
+
+  <style>
+    /* Extra styles for login page elements not in style.css */
+    .login-bg-illustration {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -60%);
+      pointer-events: none;
+    }
+
+    .login-float-card {
+      position: absolute;
+      top: 40px;
+      right: 40px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 20px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 100px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .login-float-card-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      flex-shrink: 0;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.6; transform: scale(0.85); }
+    }
+
+    @keyframes orbFloat {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(20px, 30px); }
+    }
+
+    @media (max-width: 768px) {
+      .login-float-card { display: none; }
+    }
+  </style>
+</body>
+</html>

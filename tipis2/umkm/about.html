@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang Kami — Jarak Coffee & Eatery</title>
+  <meta name="description" content="Mengenal lebih dekat Jarak Coffee & Eatery, kafe hidden gem di Limpung Batang. Sejarah, visi misi, dan nilai-nilai yang kami pegang teguh." />
+  <meta property="og:title" content="Tentang Kami — Jarak Coffee & Eatery" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loading -->
+  <div class="loading-screen" id="loading-screen">
+    <div class="loading-logo">Jarak Coffee</div>
+    <div class="loading-bar"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-main">Jarak Coffee</span>
+        <span class="nav-logo-sub">& Eatery</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle tema">☀</button>
+        <a href="login.html" class="btn-nav-login">Login</a>
+        <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="service.html">Service</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>About</span>
+        </nav>
+        <span class="section-tag reveal">Cerita Kami</span>
+        <h1 class="section-title reveal reveal-delay-1">
+          Lebih dari Sekadar<br><em>Secangkir Kopi</em>
+        </h1>
+        <p class="section-subtitle reveal reveal-delay-2" style="margin-top: 16px;">
+          Perjalanan Jarak Coffee & Eatery dimulai dari passion terhadap kopi berkualitas dan cinta akan keindahan alam Batang.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story Section -->
+  <section class="about-story">
+    <div class="container">
+      <div class="about-story-grid">
+
+        <div class="about-text">
+          <span class="section-tag reveal">Sejarah</span>
+          <h2 class="section-title reveal reveal-delay-1">Lahir dari <em>Passion</em></h2>
+          <p class="reveal reveal-delay-2" style="color: var(--text-muted); line-height: 1.9; margin-bottom: 20px; font-size: 0.95rem;">
+            Jarak Coffee & Eatery pertama kali membuka pintunya pada tahun 2019 dengan sebuah visi sederhana namun bermakna: menciptakan ruang nyaman di mana setiap orang dapat merasakan kedamaian di tengah kesibukan sehari-hari.
+          </p>
+          <p class="reveal reveal-delay-3" style="color: var(--text-muted); line-height: 1.9; margin-bottom: 20px; font-size: 0.95rem;">
+            Berlokasi strategis di Desa Ngaliyan, Kecamatan Limpung, Kabupaten Batang, kafe ini memanfaatkan keindahan alam persawahan yang mengelilinginya sebagai daya tarik utama. Setiap sudut dirancang dengan teliti untuk menciptakan suasana yang memanjakan jiwa.
+          </p>
+          <p class="reveal reveal-delay-4" style="color: var(--text-muted); line-height: 1.9; font-size: 0.95rem;">
+            Selama lebih dari 5 tahun beroperasi, Jarak Coffee & Eatery telah menjadi destinasi favorit warga Batang dan pengunjung dari berbagai daerah. Dengan konsep <em style="color: var(--gold);">hidden gem cozy culinary</em>, kami bangga telah melayani ribuan pelanggan yang setia dan terus kembali.
+          </p>
+        </div>
+
+        <div class="about-preview-img-wrap reveal reveal-delay-2">
+          <div class="img-placeholder" style="aspect-ratio: 4/5;" aria-label="Suasana Jarak Coffee">
+            <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;position:absolute;inset:0;" aria-hidden="true">
+              <defs>
+                <radialGradient id="gl2" cx="60%" cy="30%" r="70%">
+                  <stop offset="0%" stop-color="#c9a96e" stop-opacity="0.12"/>
+                  <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="400" height="500" fill="#111111"/>
+              <rect width="400" height="500" fill="url(#gl2)"/>
+              <!-- Stylized outdoor cafe scene -->
+              <rect x="0" y="340" width="400" height="160" fill="#1a1a0d" opacity="0.8"/>
+              <!-- Rice paddy lines -->
+              <line x1="0" y1="360" x2="400" y2="360" stroke="#2a2a10" stroke-width="1"/>
+              <line x1="0" y1="380" x2="400" y2="380" stroke="#2a2a10" stroke-width="0.8"/>
+              <line x1="0" y1="400" x2="400" y2="400" stroke="#2a2a10" stroke-width="0.6"/>
+              <!-- Sky gradient -->
+              <rect x="0" y="0" width="400" height="340" fill="none"/>
+              <circle cx="320" cy="80" r="60" fill="#c9a96e" opacity="0.06"/>
+              <circle cx="320" cy="80" r="40" fill="#c9a96e" opacity="0.06"/>
+              <!-- Table -->
+              <rect x="120" y="260" width="160" height="8" rx="4" fill="#3d2a10" opacity="0.8"/>
+              <rect x="150" y="268" width="10" height="40" rx="2" fill="#3d2a10" opacity="0.6"/>
+              <rect x="240" y="268" width="10" height="40" rx="2" fill="#3d2a10" opacity="0.6"/>
+              <!-- Coffee cup on table -->
+              <ellipse cx="200" cy="262" rx="18" ry="4" fill="#c9a96e" opacity="0.25"/>
+              <path d="M186 260 Q186 275 200 275 Q214 275 214 260 Z" fill="#2a1a00" stroke="#c9a96e" stroke-width="0.8" opacity="0.7"/>
+              <!-- Mountain silhouette bg -->
+              <path d="M0 280 Q100 220 200 250 Q300 220 400 270 L400 340 L0 340 Z" fill="#141408" opacity="0.6"/>
+              <!-- Decorative text -->
+              <text x="200" y="460" text-anchor="middle" font-family="serif" font-size="12" fill="#c9a96e" opacity="0.35" letter-spacing="6">SINCE 2019</text>
+            </svg>
+          </div>
+          <div class="about-float-badge">
+            <span class="about-float-badge-num">4.8</span>
+            <span class="about-float-badge-text">Rating Google</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Vision Mission -->
+      <div style="margin-top: 100px;">
+        <div style="text-align: center; margin-bottom: 16px;">
+          <span class="section-tag reveal">Visi & Misi</span>
+        </div>
+        <h2 class="section-title reveal reveal-delay-1" style="text-align:center; margin-bottom: 48px;">
+          Arah <em>Perjalanan Kami</em>
+        </h2>
+        <div class="vision-mission-grid">
+          <div class="vm-card reveal">
+            <div class="vm-card-icon">🔭</div>
+            <div class="vm-card-title">Visi</div>
+            <p class="vm-card-text">Menjadi destinasi kuliner dan kopi terfavorit di Kabupaten Batang yang dikenal atas kualitas, keramahan, dan pengalaman yang tak terlupakan bagi setiap tamu.</p>
+          </div>
+          <div class="vm-card reveal reveal-delay-1">
+            <div class="vm-card-icon">🎯</div>
+            <div class="vm-card-title">Misi</div>
+            <div class="vm-card-text">
+              <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
+                <li style="display:flex;gap:10px;font-size:0.85rem;line-height:1.6;color:var(--text-muted)"><span style="color:var(--gold);flex-shrink:0">✦</span> Menyajikan kopi specialty berkualitas tinggi dari petani lokal terpilih</li>
+                <li style="display:flex;gap:10px;font-size:0.85rem;line-height:1.6;color:var(--text-muted)"><span style="color:var(--gold);flex-shrink:0">✦</span> Menciptakan suasana yang nyaman, bersih, dan estetik untuk semua kalangan</li>
+                <li style="display:flex;gap:10px;font-size:0.85rem;line-height:1.6;color:var(--text-muted)"><span style="color:var(--gold);flex-shrink:0">✦</span> Memberikan pelayanan yang cepat, ramah, dan profesional setiap saat</li>
+                <li style="display:flex;gap:10px;font-size:0.85rem;line-height:1.6;color:var(--text-muted)"><span style="color:var(--gold);flex-shrink:0">✦</span> Mendukung pertumbuhan UMKM dan ekonomi lokal Batang</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="about-values">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 16px;">
+        <span class="section-tag reveal">Nilai Kami</span>
+      </div>
+      <h2 class="section-title reveal reveal-delay-1" style="text-align: center; margin-bottom: 8px;">
+        Prinsip yang Kami <em>Pegang Teguh</em>
+      </h2>
+      <div class="values-grid">
+        <div class="value-card reveal">
+          <div class="value-icon">☕</div>
+          <div class="value-title">Kualitas Tanpa Kompromi</div>
+          <p class="value-desc">Setiap cangkir kopi dan setiap hidangan disiapkan dengan standar kualitas tertinggi. Tidak ada jalan pintas untuk kualitas.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-1">
+          <div class="value-icon">🤝</div>
+          <div class="value-title">Keramahan Tulus</div>
+          <p class="value-desc">Kami percaya pelayanan yang tulus adalah jiwa dari bisnis kuliner. Setiap tamu diperlakukan seperti keluarga.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-2">
+          <div class="value-icon">🌿</div>
+          <div class="value-title">Keberlanjutan</div>
+          <p class="value-desc">Kami menghargai alam sekitar dan berkomitmen untuk beroperasi dengan cara yang ramah lingkungan dan berkelanjutan.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-3">
+          <div class="value-icon">💡</div>
+          <div class="value-title">Inovasi Konstan</div>
+          <p class="value-desc">Terus berinovasi dalam menu, konsep, dan pengalaman untuk memastikan setiap kunjungan selalu menawarkan sesuatu yang baru.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="about-team">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 16px;">
+        <span class="section-tag reveal">Tim Kami</span>
+      </div>
+      <h2 class="section-title reveal reveal-delay-1" style="text-align: center; margin-bottom: 8px;">
+        Orang-orang di <em>Balik Layar</em>
+      </h2>
+      <p style="text-align:center; color:var(--text-muted); max-width: 500px; margin: 0 auto; font-size: 0.9rem; line-height: 1.7;" class="reveal reveal-delay-2">
+        Tim kami terdiri dari barista berpengalaman, koki berbakat, dan staf pelayanan yang berdedikasi.
+      </p>
+
+      <div class="team-grid">
+        <div class="team-card reveal">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #8B5E3C, #c9a96e);">👨‍💼</div>
+          <div class="team-name">Bapak Suryo</div>
+          <div class="team-role">Founder & Owner</div>
+        </div>
+        <div class="team-card reveal reveal-delay-1">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #3C6B8B, #6eb4c9);">👨‍🍳</div>
+          <div class="team-name">Chef Andika</div>
+          <div class="team-role">Head Chef</div>
+        </div>
+        <div class="team-card reveal reveal-delay-2">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #3C8B6B, #6ec9a9);">☕</div>
+          <div class="team-name">Mas Bayu</div>
+          <div class="team-role">Senior Barista</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding: var(--section-pad) 0; text-align: center; border-top: 1px solid var(--border);">
+    <div class="container">
+      <span class="section-tag reveal" style="display:block; text-align:center;">Kunjungi Kami</span>
+      <h2 class="section-title reveal reveal-delay-1" style="margin-bottom: 24px;">
+        Siap Merasakan <em>Pengalamannya?</em>
+      </h2>
+      <p style="color: var(--text-muted); max-width: 480px; margin: 0 auto 40px; font-size: 0.95rem; line-height: 1.8;" class="reveal reveal-delay-2">
+        Datang dan rasakan sendiri kenapa ribuan pelanggan terus kembali ke Jarak Coffee & Eatery.
+      </p>
+      <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;" class="reveal reveal-delay-3">
+        <a href="contact.html" class="btn btn-primary">Dapatkan Petunjuk Arah</a>
+        <a href="service.html" class="btn btn-outline">Lihat Semua Layanan</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-logo">Jarak Coffee</div>
+          <div class="footer-brand-tagline">& Eatery · Est. 2019</div>
+          <p class="footer-brand-desc">Hidden Gem Cozy Culinary di tengah hamparan sawah Limpung, Batang.</p>
+          <div class="footer-socials">
+            <a href="https://www.tiktok.com/@jarakcoffee.eatery" class="footer-social" target="_blank" rel="noopener">T</a>
+            <a href="#" class="footer-social">IG</a>
+            <a href="https://wa.me/6287771754321" class="footer-social" target="_blank" rel="noopener">WA</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Navigasi</div>
+          <ul class="footer-links">
+            <li><a href="index.html">→ Beranda</a></li>
+            <li><a href="about.html">→ Tentang Kami</a></li>
+            <li><a href="service.html">→ Layanan</a></li>
+            <li><a href="contact.html">→ Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Menu Populer</div>
+          <ul class="footer-links">
+            <li><a href="service.html">→ Kopi V60</a></li>
+            <li><a href="service.html">→ Coffee Latte</a></li>
+            <li><a href="service.html">→ Nasi Goreng</a></li>
+            <li><a href="service.html">→ Rice Bowl</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Informasi</div>
+          <div class="footer-info-item">
+            <span class="footer-info-icon">📍</span>
+            <span>Sigelap, Ngaliyan, Kec. Limpung, Batang, Jawa Tengah 51271</span>
+          </div>
+          <div class="footer-info-item">
+            <span class="footer-info-icon">🕙</span>
+            <span>10.00 – 23.00 WIB</span>
+          </div>
+          <div class="footer-info-item">
+            <span class="footer-info-icon">📞</span>
+            <a href="tel:+6287771754321" style="color:inherit;">+62 877-7175-4321</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Jarak Coffee & Eatery. Semua hak dilindungi.</p>
+        <p>Dibuat dengan ♥ di Batang, Jawa Tengah</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
